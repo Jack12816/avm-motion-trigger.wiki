@@ -1,0 +1,170 @@
+<!-- Creator     : groff version 1.22.3 -->
+<!-- CreationDate: Tue Oct  6 18:31:37 2015 -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta name="generator" content="groff -Thtml, see www.gnu.org">
+<meta http-equiv="Content-Type" content="text/html; charset=US-ASCII">
+<meta name="Content-Style" content="text/css">
+<style type="text/css">
+       p       { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       pre     { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       table   { margin-top: 0; margin-bottom: 0; vertical-align: top }
+       h1      { text-align: center }
+</style>
+<title>AVMCTL</title>
+
+</head>
+<body>
+
+<h1 align="center">AVMCTL</h1>
+
+<a href="#NAME">NAME</a><br>
+<a href="#SYNOPSIS">SYNOPSIS</a><br>
+<a href="#DESCRIPTION">DESCRIPTION</a><br>
+<a href="#OPTIONS">OPTIONS</a><br>
+<a href="#COMMANDS">COMMANDS</a><br>
+<a href="#COMMON HINTS">COMMON HINTS</a><br>
+<a href="#AUTHOR">AUTHOR</a><br>
+
+<hr>
+
+
+<h2>NAME
+<a name="NAME"></a>
+</h2>
+
+
+<p style="margin-left:11%; margin-top: 1em">avmctl &minus;
+Control AVM Smart Home switches</p>
+
+<h2>SYNOPSIS
+<a name="SYNOPSIS"></a>
+</h2>
+
+
+<p style="margin-left:11%; margin-top: 1em"><b>avmctl</b>
+[OPTION] {COMMAND} ...</p>
+
+<h2>DESCRIPTION
+<a name="DESCRIPTION"></a>
+</h2>
+
+
+<p style="margin-left:11%; margin-top: 1em"><b>avmctl</b>
+helps you to control your AVM Smart Home switches like the
+AVM FRITZ!Powerline 546E. These switches can be listed,
+inspected and last but not least turned on and off. You
+could use this application from a simple Bash script.</p>
+
+<h2>OPTIONS
+<a name="OPTIONS"></a>
+</h2>
+
+
+<p style="margin-left:11%; margin-top: 1em">The following
+options are understood: <br>
+-h --help</p>
+
+<p style="margin-left:22%;">Show the available operations /
+arguments</p>
+
+<p style="margin-left:11%;">-c --config &lt;file&gt;</p>
+
+<p style="margin-left:22%;">Set the path to a config
+file</p>
+
+<p style="margin-left:11%;">-H --host</p>
+
+<p style="margin-left:22%;">Set a host for the operations
+(overwrites config host)</p>
+
+<p style="margin-left:11%;">-u --user</p>
+
+<p style="margin-left:22%;">Set a username for session
+(overwrites config username)</p>
+
+<p style="margin-left:11%;">-p --password</p>
+
+<p style="margin-left:22%;">Set a password for the session
+(overwrites config password)</p>
+
+<h2>COMMANDS
+<a name="COMMANDS"></a>
+</h2>
+
+
+
+<p style="margin-left:11%; margin-top: 1em">check-config</p>
+
+<p style="margin-left:22%;">Try to start a test session and
+on success end it</p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td width="11%"></td>
+<td width="6%">
+
+
+<p>list</p></td>
+<td width="5%"></td>
+<td width="78%">
+
+
+<p>List all usable actors and print some meta information
+about them</p></td></tr>
+</table>
+
+<p style="margin-left:11%;">present [AIN]</p>
+
+<p style="margin-left:22%;">heck if the configured actor is
+present/connected (EXIT_SUCCESS = present, EXIT_FAILURE =
+not present)</p>
+
+<p style="margin-left:11%;">state [AIN]</p>
+
+<p style="margin-left:22%;">etrieve the current state of
+the actor (EXIT_SUCCESS = on, EXIT_FAILURE = off)</p>
+
+<p style="margin-left:11%;">status [AIN]</p>
+
+<p style="margin-left:22%;">rint information about presence
+and state of the actor</p>
+
+<p style="margin-left:11%;">toggle [AIN]</p>
+
+<p style="margin-left:22%;">oggle the state of the
+actor</p>
+
+<p style="margin-left:11%;">off [AIN]</p>
+
+<p style="margin-left:22%;">Turn the actor off</p>
+
+<p style="margin-left:11%;">on [AIN]</p>
+
+<p style="margin-left:22%;">Turn the actor on</p>
+
+<h2>COMMON HINTS
+<a name="COMMON HINTS"></a>
+</h2>
+
+
+<p style="margin-left:11%; margin-top: 1em">All
+configuration arguments (-H, -u, -p and any [AIN])
+overwrites their counter parts from a configuration file.
+This is can be handy if you just want to operate on another
+actor with the same credentials or on another FRITZ!Box with
+the same username and password.</p>
+
+<h2>AUTHOR
+<a name="AUTHOR"></a>
+</h2>
+
+
+<p style="margin-left:11%; margin-top: 1em">Hermann Mayer
+&lt;jack@jity.de&gt;</p>
+<hr>
+</body>
+</html>
