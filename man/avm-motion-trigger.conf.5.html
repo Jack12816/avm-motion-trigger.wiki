@@ -1,5 +1,5 @@
 <!-- Creator     : groff version 1.22.3 -->
-<!-- CreationDate: Sun Oct 11 09:24:18 2015 -->
+<!-- CreationDate: Sun Oct 11 11:40:36 2015 -->
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
 "http://www.w3.org/TR/html4/loose.dtd">
 <html>
@@ -7,51 +7,47 @@
 <meta name="generator" content="groff -Thtml, see www.gnu.org">
 <meta http-equiv="Content-Type" content="text/html; charset=US-ASCII">
 <meta name="Content-Style" content="text/css">
-<style type="text/css">
-       p       { margin-top: 0; margin-bottom: 0; vertical-align: top }
-       pre     { margin-top: 0; margin-bottom: 0; vertical-align: top }
-       table   { margin-top: 0; margin-bottom: 0; vertical-align: top }
-       h1      { text-align: center }
-</style>
 <title>AVM-MOTION-TRIGGER</title>
 
+<link rel="stylesheet" type="text/css" href="../assets/man.css" title="style" />
 </head>
 <body>
+<a name="top_of_page">
 
 <h1 align="center">AVM-MOTION-TRIGGER</h1>
+<div class="toc">
 
-<a href="#NAME">NAME</a><br>
-<a href="#FORMAT">FORMAT</a><br>
-<a href="#DESCRIPTION">DESCRIPTION</a><br>
-<a href="#AUTHOR">AUTHOR</a><br>
+<a href="#NAME">NAME</a> | 
+<a href="#FORMAT">FORMAT</a> | 
+<a href="#DESCRIPTION">DESCRIPTION</a> | 
+<a href="#AUTHOR">AUTHOR</a></div>
 
-<hr>
 
 
 <h2>NAME
 <a name="NAME"></a>
-</h2>
+ &nbsp; &nbsp; &nbsp; &nbsp; <a href="#top_of_page"><span class="top-link">top</span></a></h2>
 
 
 
-<p style="margin-left:11%; margin-top: 1em">avm-motion-trigger.conf
+<p class="p1">avm-motion-trigger.conf
 &minus; the configuration file for the AVM Motion Trigger
 daemon</p>
 
 <h2>FORMAT
 <a name="FORMAT"></a>
-</h2>
+ &nbsp; &nbsp; &nbsp; &nbsp; <a href="#top_of_page"><span class="top-link">top</span></a></h2>
 
 
-<p style="margin-left:11%; margin-top: 1em">The
+<p class="p1">The
 configuration file is managed by <b>libconfig</b>. All
 formatting rules from their standard match to ours. <br>
 The configuration contains parameters of the form:</p>
 
-<p style="margin-left:11%; margin-top: 1em"><i>name =
+<p class="p1"><i>name =
 value;</i></p>
 
-<p style="margin-left:11%; margin-top: 1em">Any line
+<p class="p1">Any line
 starting with <i>#</i> or <i>//</i> are comments. All
 parameters which are described to be <i>strings</i> needs to
 wraped by double quotes. <i>(name = string ;)</i> <br>
@@ -61,31 +57,31 @@ needs no such wrapping. Just specify the value. <i>(name =
 
 <h2>DESCRIPTION
 <a name="DESCRIPTION"></a>
-</h2>
+ &nbsp; &nbsp; &nbsp; &nbsp; <a href="#top_of_page"><span class="top-link">top</span></a></h2>
 
 
-<p style="margin-left:11%; margin-top: 1em">The
+<p class="p1">The
 <b>avmctl</b> and the <b>avm-motion-triggerd</b> can consume
 this configuration file. The configuration contains multiple
 sections: <br>
 AVM FRITZ!Box credentials</p>
 
-<p style="margin-left:22%; margin-top: 1em">These
+<p class="p2">These
 parameters specify the credentials which should be used to
 login to a FRITZ!Box and start a new session.</p>
 
 
-<p style="margin-left:22%; margin-top: 1em"><b>hostname</b></p>
+<p class="p2"><b>hostname</b></p>
 
-<p style="margin-left:22%; margin-top: 1em">The
+<p class="p2">The
 hostname/ip[:port] of the fritzbox without protocol scheme
 or URI paths, by default <i>fritz.box</i>. This value is
 a&quot; <i>string</i>.</p>
 
 
-<p style="margin-left:22%; margin-top: 1em"><b>username</b></p>
+<p class="p2"><b>username</b></p>
 
-<p style="margin-left:22%; margin-top: 1em">The username of
+<p class="p2">The username of
 the fritzbox which is able to perform smart home management.
 <br>
 According to the documentation from AVM this setting can be
@@ -93,17 +89,17 @@ empty, by default empty. This value is a&quot;
 <i>string</i>.</p>
 
 
-<p style="margin-left:22%; margin-top: 1em"><b>password</b></p>
+<p class="p2"><b>password</b></p>
 
-<p style="margin-left:22%; margin-top: 1em">The plaintext
+<p class="p2">The plaintext
 password of the fritzbox, by default <i>0000</i>. This value
 is a <i>string</i>.</p>
 
 <p style="margin-left:11%;">Device configuration</p>
 
-<p style="margin-left:22%; margin-top: 1em"><b>ain</b></p>
+<p class="p2"><b>ain</b></p>
 
-<p style="margin-left:22%; margin-top: 1em">The Actor
+<p class="p2">The Actor
 Identification Number of the AVM Smart Switch to control.
 <br>
 The format of the AIN is <i>FF:FF:FF:FF:FF:FF</i>. This
@@ -112,9 +108,9 @@ This parameter will specify be the default actor for
 <b>avmctl</b>.</p>
 
 
-<p style="margin-left:22%; margin-top: 1em"><b>actor_command</b></p>
+<p class="p2"><b>actor_command</b></p>
 
-<p style="margin-left:22%; margin-top: 1em">The specified
+<p class="p2">The specified
 command will be send to the actor in case a motion <br>
 was detected. Available commands are:
 &lsquo;<i>on</i>&lsquo;, &lsquo;<i>off</i>&lsquo;,
@@ -124,9 +120,9 @@ Defaults to &lsquo;<i>on</i>&lsquo;. This parameter is
 This value is a <i>string</i>.</p>
 
 
-<p style="margin-left:22%; margin-top: 1em"><b>turn_device_off_after</b></p>
+<p class="p2"><b>turn_device_off_after</b></p>
 
-<p style="margin-left:22%; margin-top: 1em">Turn off the
+<p class="p2">Turn off the
 device after n seconds (eg. 10 minutes). <br>
 Specifying <i>0</i> will disable automatic turn off.
 Defaults to <i>0</i>. <br>
@@ -136,9 +132,9 @@ value is a <i>integer</i>.</p>
 <p style="margin-left:11%;">Sensor thresholds</p>
 
 
-<p style="margin-left:22%; margin-top: 1em"><b>light_sensor_thold</b></p>
+<p class="p2"><b>light_sensor_thold</b></p>
 
-<p style="margin-left:22%; margin-top: 1em">The daemon
+<p class="p2">The daemon
 takes care of a detected PIR motion if the level of the
 ambient <br>
 light is below the specified threshold. 0 will disable the
@@ -148,9 +144,9 @@ This parameter is <i>ignored by</i> <b>avmctl</b>. This
 value is a <i>integer</i>.</p>
 
 
-<p style="margin-left:22%; margin-top: 1em"><b>motion_sensor_locktime</b></p>
+<p class="p2"><b>motion_sensor_locktime</b></p>
 
-<p style="margin-left:22%; margin-top: 1em">If you set the
+<p class="p2">If you set the
 turn_device_off_after parameter to 0 you probably want <br>
 to build a toggle-by-motion setup. In this case it is
 advisable to specify <br>
@@ -164,9 +160,9 @@ value is a <i>integer</i>.</p>
 <p style="margin-left:11%;">Sensor ports</p>
 
 
-<p style="margin-left:22%; margin-top: 1em"><b>motion_sensor_gpio</b></p>
+<p class="p2"><b>motion_sensor_gpio</b></p>
 
-<p style="margin-left:22%; margin-top: 1em">Specify a GPIO
+<p class="p2">Specify a GPIO
 pin for the PIR motion sensor. The daemon assumes a state
 <br>
 change from LOW to HIGH represents a recognized motion. The
@@ -177,9 +173,9 @@ This parameter is <i>ignored by</i> <b>avmctl</b>. This
 value is a <i>integer</i>.</p>
 
 
-<p style="margin-left:22%; margin-top: 1em"><b>light_sensor_device</b></p>
+<p class="p2"><b>light_sensor_device</b></p>
 
-<p style="margin-left:22%; margin-top: 1em">The daemon
+<p class="p2">The daemon
 assumes to read the light level from a MCP3008 which is
 connected <br>
 to the SPI bus. With this setting you can choose the Linux
@@ -190,9 +186,9 @@ This parameter is <i>ignored by</i> <b>avmctl</b>. This
 value is a <i>string</i>.</p>
 
 
-<p style="margin-left:22%; margin-top: 1em"><b>light_sensor_channel</b></p>
+<p class="p2"><b>light_sensor_channel</b></p>
 
-<p style="margin-left:22%; margin-top: 1em">The daemon
+<p class="p2">The daemon
 assumes to read the light level from a MCP3008 which is
 connected <br>
 to the SPI bus. With this setting you can configure which
@@ -202,11 +198,10 @@ will be read out. This parameter is <i>ignored by</i>
 
 <h2>AUTHOR
 <a name="AUTHOR"></a>
-</h2>
+ &nbsp; &nbsp; &nbsp; &nbsp; <a href="#top_of_page"><span class="top-link">top</span></a></h2>
 
 
-<p style="margin-left:11%; margin-top: 1em">Hermann Mayer
+<p class="p1">Hermann Mayer
 &lt;jack@jity.de&gt;</p>
-<hr>
 </body>
 </html>
