@@ -1,5 +1,5 @@
 <!-- Creator     : groff version 1.22.3 -->
-<!-- CreationDate: Tue Oct  6 18:32:42 2015 -->
+<!-- CreationDate: Sun Oct 11 09:24:18 2015 -->
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
 "http://www.w3.org/TR/html4/loose.dtd">
 <html>
@@ -139,10 +139,10 @@ value is a <i>integer</i>.</p>
 <p style="margin-left:22%; margin-top: 1em"><b>light_sensor_thold</b></p>
 
 <p style="margin-left:22%; margin-top: 1em">The daemon
-takes care of a PIR motion trigger if the value of the light
-is <br>
-below the specified threshold. 0 will disable the light
-sensor check. <br>
+takes care of a detected PIR motion if the level of the
+ambient <br>
+light is below the specified threshold. 0 will disable the
+light sensor check. <br>
 With a 10-bit ADC (eg. MCP3008) the range is 0-1023. <br>
 This parameter is <i>ignored by</i> <b>avmctl</b>. This
 value is a <i>integer</i>.</p>
@@ -175,6 +175,19 @@ can be found on bcm2835.h or on
 http://www.airspayce.com/mikem/bcm2835/. <br>
 This parameter is <i>ignored by</i> <b>avmctl</b>. This
 value is a <i>integer</i>.</p>
+
+
+<p style="margin-left:22%; margin-top: 1em"><b>light_sensor_device</b></p>
+
+<p style="margin-left:22%; margin-top: 1em">The daemon
+assumes to read the light level from a MCP3008 which is
+connected <br>
+to the SPI bus. With this setting you can choose the Linux
+kernel SPI device <br>
+the daemon should use. Defaults to <i>/dev/spidev0.0</i>.
+<br>
+This parameter is <i>ignored by</i> <b>avmctl</b>. This
+value is a <i>string</i>.</p>
 
 
 <p style="margin-left:22%; margin-top: 1em"><b>light_sensor_channel</b></p>
