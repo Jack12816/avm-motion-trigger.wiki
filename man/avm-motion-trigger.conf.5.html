@@ -1,5 +1,5 @@
 <!-- Creator     : groff version 1.22.3 -->
-<!-- CreationDate: Sun Oct 11 14:03:21 2015 -->
+<!-- CreationDate: Sun Oct 11 14:11:51 2015 -->
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
 "http://www.w3.org/TR/html4/loose.dtd">
 <html>
@@ -50,7 +50,8 @@ value;</i></p>
 <p class="p1">Any line
 starting with <i>#</i> or <i>//</i> are comments. All
 parameters which are described to be <i>strings</i> needs to
-wraped by double quotes. <i>(name = string ;)</i> <br>
+wraped by double quotes. <i>(name = &quot;string&quot;;)</i>
+<br>
 All parameters which are described to be <i>integers</i>
 needs no such wrapping. Just specify the value. <i>(name =
 0;)</i></p>
@@ -86,7 +87,7 @@ used to login to a FRITZ!Box and start a new session.</p>
 
 <p>The hostname/ip[:port] of the fritzbox without protocol
 scheme or URI paths, by default <i>fritz.box</i>. This value
-is a&quot; <i>string</i>.</p></td></tr>
+is a <i>string</i>.</p></td></tr>
 <tr valign="top" align="left">
 <td></td>
 <td>
@@ -101,7 +102,7 @@ is a&quot; <i>string</i>.</p></td></tr>
 <p>The username of the fritzbox which is able to perform
 smart home management. According to the documentation from
 AVM this setting can be empty, by default empty. This value
-is a&quot; <i>string</i>.</p></td></tr>
+is a <i>string</i>.</p></td></tr>
 <tr valign="top" align="left">
 <td></td>
 <td>
@@ -169,7 +170,7 @@ a motion was detected. Available commands are:
 <p>Turn off the device after n seconds (eg. 10 minutes).
 Specifying <i>0</i> will disable automatic turn off.
 Defaults to <i>0</i>. This parameter is <i>ignored by</i>
-<b>avmctl</b>. This value is a <i>integer</i>.</p></td></tr>
+<b>avmctl</b>. This value is an <i>integer</i>.</p></td></tr>
 </table>
 
 <p class="p1"><b>Sensor
@@ -192,7 +193,7 @@ thresholds</b></p>
 level of the ambient light is below the specified threshold.
 0 will disable the light sensor check. With a 10-bit ADC
 (eg. MCP3008) the range is 0-1023. This parameter is
-<i>ignored by</i> <b>avmctl</b>. This value is a
+<i>ignored by</i> <b>avmctl</b>. This value is an
 <i>integer</i>.</p> </td></tr>
 <tr valign="top" align="left">
 <td></td>
@@ -211,7 +212,7 @@ case it is advisable to specify a time range which prevent
 jitter triggering. So no action is performed for n seconds
 after a motion was detected. Defaults to <i>30</i> seconds.
 This parameter is <i>ignored by</i> <b>avmctl</b>. This
-value is a <i>integer</i>.</p></td></tr>
+value is an <i>integer</i>.</p></td></tr>
 </table>
 
 <p class="p1"><b>Sensor
@@ -235,7 +236,7 @@ assumes a state change from LOW to HIGH represents a
 recognized motion. The GPIO pin mapping can be found on
 bcm2835.h or on http://www.airspayce.com/mikem/bcm2835/.
 This parameter is <i>ignored by</i> <b>avmctl</b>. This
-value is a <i>integer</i>.</p></td></tr>
+value is an <i>integer</i>.</p></td></tr>
 <tr valign="top" align="left">
 <td></td>
 <td>
@@ -268,7 +269,7 @@ use. Defaults to <i>/dev/spidev0.0</i>. This parameter is
 MCP3008 which is connected to the SPI bus. With this setting
 you can configure which channel of the chip will be read
 out. This parameter is <i>ignored by</i> <b>avmctl</b>. This
-value is a <i>integer</i>.</p></td></tr>
+value is an <i>integer</i>.</p></td></tr>
 </table>
 
 <h2>AUTHOR
