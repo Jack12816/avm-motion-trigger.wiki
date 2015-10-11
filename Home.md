@@ -1,4 +1,4 @@
-![avm-trigger-daemon](assets/logo-project.png)
+![avm-trigger-daemon](./assets/logo-project.png)
 
 ### Man pages
 
