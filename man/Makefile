@@ -19,7 +19,7 @@ $(BUILD_PAGES): IN_FILE = $(@:build-%.html=%)
 $(BUILD_PAGES): OUT_FILE = $(@:build-%=%)
 $(BUILD_PAGES):
 	-$(TEST) -f $(IN_FILE) && \
-		($(CAT) $(IN_FILE) | $(GROFF) -mandoc -Thtml \
+		($(CAT) $(IN_FILE) | $(GROFF) -mwww -mandoc -Thtml \
 			| $(SED) '/<style type="text\/css">/,+5d;' \
 			| $(SED) '/<\/head>/i <link rel="stylesheet" type="text/css" href="../assets/man.css" title="style" />' \
 			| $(SED) '/<body>/a <a name="top_of_page">' \
@@ -29,8 +29,12 @@ $(BUILD_PAGES):
 			| $(TAC) | $(SED) '/<\/a> | / {s/<\/a> | /<\/a><\/div>/; :loop; n; b loop}' | $(TAC) \
 			| $(SED) '/<hr>/d' \
 			| $(SED) 's/style="margin-left:11%; margin-top: 1em"/class="p1"/g' \
+			| $(SED) 's/style="margin-left:11%;"/class="p1"/g' \
 			| $(SED) 's/style="margin-left:22%; margin-top: 1em"/class="p2"/g' \
+			| $(SED) 's/style="margin-left:22%;"/class="p2"/g' \
 			| $(SED) 's/style="margin-left:33%; margin-top: 1em"/class="p3"/g' \
+			| $(SED) 's/style="margin-left:33%;"/class="p3"/g' \
+			| $(SED) 's/td width=".*%"/td/g' \
 				> $(OUT_FILE))
 
 $(CLEAN_PAGES): FILE = $(@:clean-%=%)

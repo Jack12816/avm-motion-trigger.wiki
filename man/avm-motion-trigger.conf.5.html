@@ -1,5 +1,5 @@
 <!-- Creator     : groff version 1.22.3 -->
-<!-- CreationDate: Sun Oct 11 11:40:36 2015 -->
+<!-- CreationDate: Sun Oct 11 14:03:21 2015 -->
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
 "http://www.w3.org/TR/html4/loose.dtd">
 <html>
@@ -7,14 +7,14 @@
 <meta name="generator" content="groff -Thtml, see www.gnu.org">
 <meta http-equiv="Content-Type" content="text/html; charset=US-ASCII">
 <meta name="Content-Style" content="text/css">
-<title>AVM-MOTION-TRIGGER</title>
+<title>avm-motion-trigger.conf</title>
 
 <link rel="stylesheet" type="text/css" href="../assets/man.css" title="style" />
 </head>
 <body>
 <a name="top_of_page">
 
-<h1 align="center">AVM-MOTION-TRIGGER</h1>
+<h1 align="center">avm-motion-trigger.conf</h1>
 <div class="toc">
 
 <a href="#NAME">NAME</a> | 
@@ -61,140 +61,215 @@ needs no such wrapping. Just specify the value. <i>(name =
 
 
 <p class="p1">The
-<b>avmctl</b> and the <b>avm-motion-triggerd</b> can consume
-this configuration file. The configuration contains multiple
-sections: <br>
-AVM FRITZ!Box credentials</p>
+<a href="avmctl.1.html">avmctl (1)</a> and the
+<a href="avm-motion-triggerd.1.html">avm-motion-triggerd (1)</a>
+binaries can consume this configuration file. The
+configuration contains multiple sections:</p>
 
-<p class="p2">These
-parameters specify the credentials which should be used to
-login to a FRITZ!Box and start a new session.</p>
+<p class="p1"><b>AVM
+FRITZ!Box credentials</b> <br>
+These parameters specify the credentials which should be
+used to login to a FRITZ!Box and start a new session.</p>
 
-
-<p class="p2"><b>hostname</b></p>
-
-<p class="p2">The
-hostname/ip[:port] of the fritzbox without protocol scheme
-or URI paths, by default <i>fritz.box</i>. This value is
-a&quot; <i>string</i>.</p>
-
-
-<p class="p2"><b>username</b></p>
-
-<p class="p2">The username of
-the fritzbox which is able to perform smart home management.
-<br>
-According to the documentation from AVM this setting can be
-empty, by default empty. This value is a&quot;
-<i>string</i>.</p>
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td></td>
+<td>
 
 
-<p class="p2"><b>password</b></p>
+<p><b>hostname</b></p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
 
-<p class="p2">The plaintext
-password of the fritzbox, by default <i>0000</i>. This value
-is a <i>string</i>.</p>
 
-<p style="margin-left:11%;">Device configuration</p>
+<p>The hostname/ip[:port] of the fritzbox without protocol
+scheme or URI paths, by default <i>fritz.box</i>. This value
+is a&quot; <i>string</i>.</p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
 
-<p class="p2"><b>ain</b></p>
 
-<p class="p2">The Actor
-Identification Number of the AVM Smart Switch to control.
-<br>
-The format of the AIN is <i>FF:FF:FF:FF:FF:FF</i>. This
-value is a <i>string</i>. <br>
+<p><b>username</b></p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
+
+
+<p>The username of the fritzbox which is able to perform
+smart home management. According to the documentation from
+AVM this setting can be empty, by default empty. This value
+is a&quot; <i>string</i>.</p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
+
+
+<p><b>password</b></p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
+
+
+<p>The plaintext password of the fritzbox, by default
+<i>0000</i>. This value is a <i>string</i>.</p></td></tr>
+</table>
+
+<p class="p1"><b>Device
+configuration</b></p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td></td>
+<td>
+
+
+<p><b>ain</b></p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
+
+
+<p>The Actor Identification Number of the AVM Smart Switch
+to control. The format of the AIN is
+<i>FF:FF:FF:FF:FF:FF</i>. This value is a <i>string</i>.
 This parameter will specify be the default actor for
-<b>avmctl</b>.</p>
+<b>avmctl</b>.</p> </td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
 
 
-<p class="p2"><b>actor_command</b></p>
+<p><b>actor_command</b></p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
 
-<p class="p2">The specified
-command will be send to the actor in case a motion <br>
-was detected. Available commands are:
+
+<p>The specified command will be send to the actor in case
+a motion was detected. Available commands are:
 &lsquo;<i>on</i>&lsquo;, &lsquo;<i>off</i>&lsquo;,
-&lsquo;<i>toggle</i>&lsquo;. <br>
-Defaults to &lsquo;<i>on</i>&lsquo;. This parameter is
-<i>ignored by</i> <b>avmctl</b>. <br>
-This value is a <i>string</i>.</p>
+&lsquo;<i>toggle</i>&lsquo;. Defaults to
+&lsquo;<i>on</i>&lsquo;. This parameter is <i>ignored by</i>
+<b>avmctl</b>. This value is a <i>string</i>.</p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
 
 
-<p class="p2"><b>turn_device_off_after</b></p>
+<p><b>turn_device_off_after</b></p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
 
-<p class="p2">Turn off the
-device after n seconds (eg. 10 minutes). <br>
+
+<p>Turn off the device after n seconds (eg. 10 minutes).
 Specifying <i>0</i> will disable automatic turn off.
-Defaults to <i>0</i>. <br>
+Defaults to <i>0</i>. This parameter is <i>ignored by</i>
+<b>avmctl</b>. This value is a <i>integer</i>.</p></td></tr>
+</table>
+
+<p class="p1"><b>Sensor
+thresholds</b></p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td></td>
+<td>
+
+
+<p><b>light_sensor_thold</b></p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
+
+
+<p>The daemon takes care of a detected PIR motion if the
+level of the ambient light is below the specified threshold.
+0 will disable the light sensor check. With a 10-bit ADC
+(eg. MCP3008) the range is 0-1023. This parameter is
+<i>ignored by</i> <b>avmctl</b>. This value is a
+<i>integer</i>.</p> </td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
+
+
+<p><b>motion_sensor_locktime</b></p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
+
+
+<p>If you set the turn_device_off_after parameter to 0 you
+probably want to build a toggle-by-motion setup. In this
+case it is advisable to specify a time range which prevent
+jitter triggering. So no action is performed for n seconds
+after a motion was detected. Defaults to <i>30</i> seconds.
 This parameter is <i>ignored by</i> <b>avmctl</b>. This
-value is a <i>integer</i>.</p>
+value is a <i>integer</i>.</p></td></tr>
+</table>
 
-<p style="margin-left:11%;">Sensor thresholds</p>
+<p class="p1"><b>Sensor
+ports</b></p>
+
+<table width="100%" border="0" rules="none" frame="void"
+       cellspacing="0" cellpadding="0">
+<tr valign="top" align="left">
+<td></td>
+<td>
 
 
-<p class="p2"><b>light_sensor_thold</b></p>
+<p><b>motion_sensor_gpio</b></p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
 
-<p class="p2">The daemon
-takes care of a detected PIR motion if the level of the
-ambient <br>
-light is below the specified threshold. 0 will disable the
-light sensor check. <br>
-With a 10-bit ADC (eg. MCP3008) the range is 0-1023. <br>
+
+<p>Specify a GPIO pin for the PIR motion sensor. The daemon
+assumes a state change from LOW to HIGH represents a
+recognized motion. The GPIO pin mapping can be found on
+bcm2835.h or on http://www.airspayce.com/mikem/bcm2835/.
 This parameter is <i>ignored by</i> <b>avmctl</b>. This
-value is a <i>integer</i>.</p>
+value is a <i>integer</i>.</p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
 
 
-<p class="p2"><b>motion_sensor_locktime</b></p>
-
-<p class="p2">If you set the
-turn_device_off_after parameter to 0 you probably want <br>
-to build a toggle-by-motion setup. In this case it is
-advisable to specify <br>
-a time range which prevent jitter triggering. So no action
-is performed <br>
-for n seconds after a motion was detected. Defaults to
-<i>30</i> seconds. <br>
-This parameter is <i>ignored by</i> <b>avmctl</b>. This
-value is a <i>integer</i>.</p>
-
-<p style="margin-left:11%;">Sensor ports</p>
+<p><b>light_sensor_device</b></p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
 
 
-<p class="p2"><b>motion_sensor_gpio</b></p>
-
-<p class="p2">Specify a GPIO
-pin for the PIR motion sensor. The daemon assumes a state
-<br>
-change from LOW to HIGH represents a recognized motion. The
-GPIO pin mapping <br>
-can be found on bcm2835.h or on
-http://www.airspayce.com/mikem/bcm2835/. <br>
-This parameter is <i>ignored by</i> <b>avmctl</b>. This
-value is a <i>integer</i>.</p>
+<p>The daemon assumes to read the light level from a
+MCP3008 which is connected to the SPI bus. With this setting
+you can choose the Linux kernel SPI device the daemon should
+use. Defaults to <i>/dev/spidev0.0</i>. This parameter is
+<i>ignored by</i> <b>avmctl</b>. This value is a
+<i>string</i>.</p> </td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
 
 
-<p class="p2"><b>light_sensor_device</b></p>
-
-<p class="p2">The daemon
-assumes to read the light level from a MCP3008 which is
-connected <br>
-to the SPI bus. With this setting you can choose the Linux
-kernel SPI device <br>
-the daemon should use. Defaults to <i>/dev/spidev0.0</i>.
-<br>
-This parameter is <i>ignored by</i> <b>avmctl</b>. This
-value is a <i>string</i>.</p>
+<p><b>light_sensor_channel</b></p></td></tr>
+<tr valign="top" align="left">
+<td></td>
+<td>
 
 
-<p class="p2"><b>light_sensor_channel</b></p>
-
-<p class="p2">The daemon
-assumes to read the light level from a MCP3008 which is
-connected <br>
-to the SPI bus. With this setting you can configure which
-channel of the chip <br>
-will be read out. This parameter is <i>ignored by</i>
-<b>avmctl</b>. This value is a <i>integer</i>.</p>
+<p>The daemon assumes to read the light level from a
+MCP3008 which is connected to the SPI bus. With this setting
+you can configure which channel of the chip will be read
+out. This parameter is <i>ignored by</i> <b>avmctl</b>. This
+value is a <i>integer</i>.</p></td></tr>
+</table>
 
 <h2>AUTHOR
 <a name="AUTHOR"></a>

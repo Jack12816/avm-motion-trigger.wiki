@@ -44,10 +44,10 @@ p.p1 {
     margin-left: 50px;
 }
 p.p2 {
-    margin-left: 100px;
+    margin-left: 70px
 }
 p.p3 {
-    margin-left: 150px;
+    margin-left: 100px;
 }
 
 div.toc {
@@ -212,3 +212,18 @@ pre  { font-family: monospace, courier; }
 #a:visited { text-decoration: none; color: blue; }
 a:hover   { text-decoration: underline; color: red; }
 a:active  { text-decoration: underline; background-color: #FFD0D0; }
+
+td p {
+    margin-top: 5px;
+}
+
+tr td:first-child {
+    width: 70px;
+}
+
+tr td:last-child {
+}
+
+table tr:nth-child(even) td:nth-child(2) {
+    padding-left: 20px;
+}
